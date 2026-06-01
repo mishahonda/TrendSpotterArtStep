@@ -92,7 +92,7 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    background-color: rgb(213, 215, 218);
+    background-color: rgb(70, 70, 70);
     padding: 20px;
     width: 830px;
     border: none;
@@ -103,7 +103,7 @@ body {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    background-color: rgb(213, 215, 218);
+    background-color: rgbrgb(70, 70, 70);
     padding: 20px;
     width: 800px;
     border: none;
